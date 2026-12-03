@@ -1,0 +1,9 @@
+[
+  {
+    "id": "msg-001",
+    "title": "System Notice",
+    "message": "Please run a Google Drive backup today!",
+    "type": "info",
+    "date": "2026-12-04"
+  }
+]
