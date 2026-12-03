@@ -7,3 +7,13 @@
     "date": "2026-12-04"
   }
 ]
+
+[
+  {
+    "id": "msg-002",
+    "title": "TESTING",
+    "message": "TEST",
+    "type": "JUST FOR FUN",
+    "date": "2026-12-04"
+  }
+]
