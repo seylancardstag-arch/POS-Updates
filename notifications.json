@@ -1,19 +1,16 @@
 [
   {
+    "id": "msg-002",
+    "title": "TESTING",
+    "message": "TEST",
+    "type": "info",
+    "date": "2026-12-04"
+  },
+  {
     "id": "msg-001",
     "title": "System Notice",
     "message": "Please run a Google Drive backup today!",
     "type": "info",
-    "date": "2026-12-04"
-  }
-]
-
-[
-  {
-    "id": "msg-002",
-    "title": "TESTING",
-    "message": "TEST",
-    "type": "JUST FOR FUN",
     "date": "2026-12-04"
   }
 ]
